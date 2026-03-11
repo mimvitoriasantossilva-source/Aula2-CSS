@@ -1,0 +1,34 @@
+/*reomove as margens padrao do navegador*/
+body{margin:0;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+background-color:rgb(235, 167, 218); color:rgb(68, 21, 111);
+text-align:center;}
+/*Cabeçalho do site*/
+header{background-color:rgb(231, 146, 206);
+padding:20 xp; text-align:center;}
+/*menu*/
+nav a{color:rgb(141, 86, 192);
+text-decoration: none; margin:15 px;
+font-weight: bold;}
+/*efeito quando passar o mouse*/
+nav a:hover{color: rgb(76, 16, 133);}
+/*area principal*/
+main{padding:50px;}
+/*Caixa de cada jogo*/
+.game{background-color: rgb(230, 141, 203);
+padding:20px;
+margin-bottom:30px;
+border-radius: 30px;}
+/*titulo do jogo*/
+.game h2{color:rgb(64, 3, 105);}
+/*Botao*/
+button{background-color: rgb(172, 98, 187);
+padding: 10px 15px;
+cursor: pointer;
+border-radius: 30px;}
+/*Botao efeito*/
+button:hover{background-color: rgb(216, 63, 221);}
+/*Rodape*/
+footer{background-color: rgb(231, 146, 206);
+text-align: center;
+padding: 10px;}
